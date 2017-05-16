@@ -1,4 +1,4 @@
-Plano de Projeto - Revisão 0.1 (18/03/17)
+Plano de Projeto - Revisão 0.2 (16/05/17)
 
 Este documento tem a finalidade de orientar e direcionar a atual equipe do projeto, assim como novos colaboradores, a metodologia de gerenciamento, execução e comunicação do mesmo. Estas premissas foram acordadas em reunião realizada na data da última revisão.
 
@@ -16,7 +16,7 @@ Ao fim de cada Sprint, são realizadas a Sprint Review e a Sprint Retrospective,
 
 Sponsor - Márcio Araujo
 
-Product Onwer - Sir Carvalho
+Product Onwer - Sir Carvalho / Oscar
 
 Scrumm Master - Maurício
 
