@@ -14,9 +14,9 @@ Ao fim de cada Sprint, são realizadas a Sprint Review e a Sprint Retrospective,
 
 3. Equipe do Projeto
 
-Sponsor - Márcio Araujo
+Project Leader - Márcio Araujo
 
-Product Onwer - Sir Carvalho / Oscar
+Product Owner - Sir Carvalho / Oscar
 
 Scrumm Master - Maurício
 
