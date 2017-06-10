@@ -1,4 +1,4 @@
-Plano de Projeto - Revisão 0.2 (16/05/17)
+Plano de Projeto - Revisão 0.3 (10/06/17)
 
 Este documento tem a finalidade de orientar e direcionar a atual equipe do projeto, assim como novos colaboradores, a metodologia de gerenciamento, execução e comunicação do mesmo. Estas premissas foram acordadas em reunião realizada na data da última revisão.
 
@@ -14,7 +14,7 @@ Ao fim de cada Sprint, são realizadas a Sprint Review e a Sprint Retrospective,
 
 3. Equipe do Projeto
 
-Project Leader - Márcio Araujo
+Project Leader - Márcio Araujo / Vicenzo
 
 Product Owner - Sir Carvalho / Oscar
 
