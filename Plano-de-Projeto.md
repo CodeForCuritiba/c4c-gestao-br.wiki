@@ -1,4 +1,4 @@
-Plano de Projeto - Revisão 0.3 (10/06/17)
+Plano de Projeto - Revisão 0.4 (20/07/17)
 
 Este documento tem a finalidade de orientar e direcionar a atual equipe do projeto, assim como novos colaboradores, a metodologia de gerenciamento, execução e comunicação do mesmo. Estas premissas foram acordadas em reunião realizada na data da última revisão.
 
@@ -35,6 +35,11 @@ Qualquer outra atividade de projeto será realizada ou registrada no GitHub, de 
 - Novos documentos de projeto e suas atualizações alimentam a aba "Wiki";
 
 - Reuniões são registradas também na aba "Wiki" e devem conter data, pauta e definições.
+
+4.3 Bizagi Process Modeler
+
+Fluxogramas de processos são modelados através do software Bizagi Process Modeler, que tem uma versão gratuita no link:
+https://www.bizagi.com/pt/produtos/bpm-suite/modeler
 
 5. Revisões deste documento
 
